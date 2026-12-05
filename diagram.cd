@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="automat_biletowy.Program">
+    <Position X="3.5" Y="0.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="automat" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="automat_biletowy.Automat">
+    <Position X="3.5" Y="2.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAACBgAAAAAAQAgAAAAAIAgEEAAAAAAgAABAQgA=</HashCode>
+      <FileName>Automat.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="czytnik" />
+      <Field Name="plik" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Field Name="cennik" />
+      <Field Name="transakcje" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="automat_biletowy.CzytnikKart">
+    <Position X="0.5" Y="2.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>CzytnikKart.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.RodzajBiletu">
+    <Position X="0.5" Y="4.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAgAAAAAAAAAAAAAgAAAAABAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>RodzajBiletu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.Karta">
+    <Position X="0.5" Y="6.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAIAAAABAAA=</HashCode>
+      <FileName>Karta.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.PlikTransakcji">
+    <Position X="3.5" Y="7" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAgEAAAAAAIAAAAAAAAAA=</HashCode>
+      <FileName>PlikTransakcji.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.Transakcja">
+    <Position X="6.25" Y="6.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAABIAAAAAAIAgAAAAAgAAABAAAAAAAEAAAAA=</HashCode>
+      <FileName>Transakcja.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.RaportSprzedazy">
+    <Position X="9" Y="6.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAIAABAAAAAAEAACAAAAAAAAAAA=</HashCode>
+      <FileName>RaportSprzedazy.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Field Name="transakcje" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="automat_biletowy.BrakSrodkowException">
+    <Position X="6.5" Y="2.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>BrakSrodkowException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.NieznanyBiletException">
+    <Position X="9" Y="2.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NieznanyBiletException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="automat_biletowy.BladEventArgs">
+    <Position X="11.5" Y="3.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAABAAAAAAA=</HashCode>
+      <FileName>BladEventArgs.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Exception" Collapsed="true">
+    <Position X="7.75" Y="1.5" Width="1.75" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="System.EventArgs" Collapsed="true">
+    <Position X="11.5" Y="6.75" Width="1.75" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
