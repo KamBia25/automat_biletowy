@@ -11,7 +11,7 @@ namespace automat_biletowy
     {
         private List<Transakcja> transakcje;
 
-        public Dictionary<string, int> IloscWgRodzaju(DateTime dataOd, DateTime dataDo)
+        public Dictionary<RodzajBiletu, int> IloscWgRodzaju(DateTime dataOd, DateTime dataDo)
         {
             throw new NotImplementedException();
         }
@@ -21,7 +21,7 @@ namespace automat_biletowy
             throw new NotImplementedException();
         }
 
-        public Dictionary<string, decimal> KwotaWgRodzaju()
+        public Dictionary<RodzajBiletu, decimal> KwotaWgRodzaju()
         {
             throw new NotImplementedException();
         }

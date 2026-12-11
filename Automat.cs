@@ -1,45 +1,29 @@
 using System;
-using System.Collections.Generic;
 
 namespace automat_biletowy
 {
+    /// <summary>
+    /// Klasa centralna: wydaje bilety, pobiera opłatę czytnikiem kart
+    /// i zapisuje transakcje w bazie.
+    /// </summary>
     public class Automat
     {
         private string id;
         private string lokalizacja;
-        private List<RodzajBiletu> cennik;
-        private List<Transakcja> transakcje;
         private CzytnikKart czytnik;
-        private PlikTransakcji plik;
+        private BazaTransakcji baza;
 
-        public event EventHandler<BladEventArgs> BladWystapil;
-
-        public void DodajRodzajBiletu(RodzajBiletu r)
+        public decimal PodajCene(RodzajBiletu rodzaj)
         {
             throw new NotImplementedException();
         }
 
-        public Transakcja SprzedajBilety(string kod, int ilosc, Karta karta)
-        {
-            throw new NotImplementedException();
-        }
-
-        public void WczytajTransakcje()
-        {
-            throw new NotImplementedException();
-        }
-
-        public void ZapiszTransakcje()
+        public Transakcja SprzedajBilety(RodzajBiletu rodzaj, int ilosc, string numerKarty)
         {
             throw new NotImplementedException();
         }
 
         public RaportSprzedazy UtworzRaport()
-        {
-            throw new NotImplementedException();
-        }
-
-        protected void OnBladWystapil(Exception ex)
         {
             throw new NotImplementedException();
         }

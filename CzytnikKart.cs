@@ -7,7 +7,7 @@ namespace automat_biletowy
     /// </summary>
     public class CzytnikKart
     {
-        public bool PobierzOplate(Karta karta, decimal kwota)
+        public bool PobierzOplate(string numerKarty, decimal kwota)
         {
             throw new NotImplementedException();
         }

@@ -1,13 +1,14 @@
 namespace automat_biletowy
 {
     /// <summary>
-    /// Pozycja w cenniku, np. N75 - normalny 75-minutowy - 4,50 zł.
+    /// Rodzaje biletów, które sprzedaje automat.
     /// </summary>
-    public class RodzajBiletu
+    public enum RodzajBiletu
     {
-        public string Kod { get; set; }
-        public string Nazwa { get; set; }
-        public decimal Cena { get; set; }
-        public int CzasWaznosciMin { get; set; }
+        Normalny20,
+        Normalny75,
+        Ulgowy20,
+        Ulgowy75,
+        Dobowy
     }
 }

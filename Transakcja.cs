@@ -1,18 +1,29 @@
 using System;
+using System.Collections.Generic;
 
 namespace automat_biletowy
 {
     /// <summary>
-    /// Jedna sprzedaż = jedna linia w pliku tekstowym.
+    /// Jedna sprzedaż: lista wydanych biletów i numer karty, którą zapłacono.
+    /// W pliku zapisywana jako jedna linia.
     /// </summary>
     public class Transakcja
     {
         public int Id { get; set; }
         public DateTime Data { get; set; }
-        public string KodBiletu { get; set; }
-        public int Ilosc { get; set; }
-        public decimal Kwota { get; set; }
+        public List<RodzajBiletu> Bilety { get; set; } = new List<RodzajBiletu>();
         public string NumerKarty { get; set; }
+        public decimal Kwota { get; set; }
+
+        public void DodajBilet(RodzajBiletu rodzaj)
+        {
+            throw new NotImplementedException();
+        }
+
+        public decimal ObliczKwote()
+        {
+            throw new NotImplementedException();
+        }
 
         public string DoLinii()
         {
