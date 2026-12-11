@@ -14,14 +14,13 @@ namespace automat_biletowy
 
         public void Dodaj(Transakcja t)
         {
-            throw new NotImplementedException();
+            transakcje.Add(t);
         }
 
         public List<Transakcja> PobierzWszystkie()
         {
-            throw new NotImplementedException();
+            return transakcje;
         }
-
         public void WczytajZPliku()
         {
             throw new NotImplementedException();

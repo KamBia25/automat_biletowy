@@ -17,7 +17,7 @@ namespace automat_biletowy
 
         public void DodajBilet(RodzajBiletu rodzaj)
         {
-            throw new NotImplementedException();
+            Bilety.Add(rodzaj);
         }
 
         public decimal ObliczKwote()

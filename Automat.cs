@@ -15,7 +15,15 @@ namespace automat_biletowy
 
         public decimal PodajCene(RodzajBiletu rodzaj)
         {
-            throw new NotImplementedException();
+            switch (rodzaj)
+            {
+                case RodzajBiletu.Normalny20: return 3.40m;
+                case RodzajBiletu.Normalny75: return 4.50m;
+                case RodzajBiletu.Ulgowy20: return 1.70m;
+                case RodzajBiletu.Ulgowy75: return 2.25m;
+                case RodzajBiletu.Dobowy: return 15.00m;
+                default: throw new ArgumentException("Nieznany rodzaj biletu");
+            }
         }
 
         public Transakcja SprzedajBilety(RodzajBiletu rodzaj, int ilosc, string numerKarty)
@@ -27,5 +35,6 @@ namespace automat_biletowy
         {
             throw new NotImplementedException();
         }
+
     }
 }
