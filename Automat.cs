@@ -13,6 +13,7 @@ namespace automat_biletowy
         private CzytnikKart czytnik;
         private BazaTransakcji baza;
 
+
         public decimal PodajCene(RodzajBiletu rodzaj)
         {
             switch (rodzaj)

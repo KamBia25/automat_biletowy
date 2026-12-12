@@ -9,4 +9,10 @@
     <NoWarn>CS0169;CS0067;CS0649;CS0414</NoWarn>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Update="transakcje.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
