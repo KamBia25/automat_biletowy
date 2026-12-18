@@ -22,7 +22,12 @@ namespace automat_biletowy
 
         public decimal ObliczKwote()
         {
-            throw new NotImplementedException();
+            decimal suma = 0;
+            foreach (RodzajBiletu b in Bilety)
+            {
+                suma += Automat.PodajCene(b);
+            }
+            return suma;
         }
 
         public string DoLinii()

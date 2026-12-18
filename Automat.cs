@@ -13,8 +13,15 @@ namespace automat_biletowy
         private CzytnikKart czytnik;
         private BazaTransakcji baza;
 
+        public Automat(string id, string lokalizacja)
+        {
+            this.id = id;
+            this.lokalizacja = lokalizacja;
+            czytnik = new CzytnikKart();
+            baza = new BazaTransakcji("transakcje.txt");
+        }
 
-        public decimal PodajCene(RodzajBiletu rodzaj)
+        public static decimal PodajCene(RodzajBiletu rodzaj)
         {
             switch (rodzaj)
             {
@@ -29,13 +36,37 @@ namespace automat_biletowy
 
         public Transakcja SprzedajBilety(RodzajBiletu rodzaj, int ilosc, string numerKarty)
         {
-            throw new NotImplementedException();
+            if (ilosc <= 0)
+            {
+                Console.WriteLine("Niepoprawna liczba biletów.");
+                return null;
+            }
+
+            Transakcja t = new Transakcja();
+            t.Id = baza.PobierzWszystkie().Count + 1;
+            t.Data = DateTime.Now;
+            t.NumerKarty = numerKarty;
+
+            for (int i = 0; i < ilosc; i++)
+            {
+                t.DodajBilet(rodzaj);
+            }
+
+            t.Kwota = t.ObliczKwote();
+
+            if (!czytnik.PobierzOplate(numerKarty, t.Kwota))
+            {
+                Console.WriteLine("Płatność odrzucona - bilety nie zostały wydane.");
+                return null;
+            }
+
+            baza.Dodaj(t);
+            return t;
         }
 
         public RaportSprzedazy UtworzRaport()
         {
             throw new NotImplementedException();
         }
-
     }
 }

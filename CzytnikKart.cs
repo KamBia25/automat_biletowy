@@ -9,7 +9,13 @@ namespace automat_biletowy
     {
         public bool PobierzOplate(string numerKarty, decimal kwota)
         {
-            throw new NotImplementedException();
+            if (string.IsNullOrWhiteSpace(numerKarty) || kwota <= 0)
+            {
+                return false;
+            }
+
+            Console.WriteLine($"Pobrano {kwota} zł z karty {numerKarty}");
+            return true;
         }
     }
 }

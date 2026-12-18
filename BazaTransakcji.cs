@@ -12,6 +12,11 @@ namespace automat_biletowy
         private string sciezka;
         private List<Transakcja> transakcje = new List<Transakcja>();
 
+        public BazaTransakcji(string sciezka)
+        {
+            this.sciezka = sciezka;
+        }
+
         public void Dodaj(Transakcja t)
         {
             transakcje.Add(t);
@@ -21,6 +26,7 @@ namespace automat_biletowy
         {
             return transakcje;
         }
+
         public void WczytajZPliku()
         {
             throw new NotImplementedException();
